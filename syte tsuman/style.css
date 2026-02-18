@@ -1,0 +1,395 @@
+/* Фон сторінки */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle at top, #140026, #070012 70%);
+    color: #f5edff;
+    overflow-x: hidden;
+}
+
+/* Анімовані неонові лінії фону */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    background: repeating-linear-gradient(
+        120deg,
+        rgba(168,85,255,0.05) 0px,
+        rgba(168,85,255,0.05) 2px,
+        transparent 2px,
+        transparent 40px
+    );
+    animation: moveLines 20s linear infinite;
+    z-index: -1;
+}
+/* Неоновий курсор */
+body {
+    cursor: none;
+}
+body {
+    font-size: 40px; /* або будь-яке інше число */
+}
+header h1 {
+    margin: 0;
+    color: #f3e8ff;
+    animation: titleGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 10px #7e22ce, 0 0 20px #7e22ce;
+    }
+    to {
+        text-shadow: 0 0 20px #c084fc, 0 0 40px #a855ff;
+    }
+}
+.content {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px 50px;
+
+    font-size: 30px;
+    line-height: 1.8;
+    text-align: center;
+
+    color: #e9d5ff;
+
+    background: rgba(30, 0, 50, 0.6);
+    border-radius: 20px;
+
+    box-shadow: 
+        0 0 20px #a855f7,
+        0 0 40px rgba(168, 85, 247, 0.4);
+
+    backdrop-filter: blur(10px);
+
+    animation: glowBox 4s ease-in-out infinite alternate;
+}
+
+.neon-cursor {
+    position: fixed;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #e9d5ff 0%, #a855ff 60%, transparent 70%);
+    box-shadow: 0 0 15px #a855ff, 0 0 30px #a855ff;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+@keyframes moveLines {
+    from { transform: translate(0,0); }
+    to { transform: translate(200px,200px); }
+}
+
+/* Шапка */
+header {
+    background: linear-gradient(90deg, #1a0033, #2a004d, #3b0070);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 25px #a855ff;
+    animation: glowHeader 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowHeader {
+    from { box-shadow: 0 0 15px #7e22ce; }
+    to { box-shadow: 0 0 35px #c084fc; }
+}
+
+header h1 {
+    margin: 0;
+    color: #e9d5ff;
+    text-shadow: 0 0 15px #a855ff;
+}
+
+/* Меню */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+nav a {
+    color: #e9d5ff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 7px 14px;
+    border: 1px solid #a855ff;
+    border-radius: 8px;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a:hover {
+    background: #a855ff;
+    color: #0b0615;
+    box-shadow: 0 0 15px #a855ff;
+    transform: translateY(-2px);
+}
+
+/* Основний блок */
+main {
+    padding: 30px;
+}
+
+/* Секції */
+section {
+    background: rgba(25, 0, 50, 0.6);
+    backdrop-filter: blur(6px);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    border: 1px solid rgba(168,85,255,0.3);
+    box-shadow: 0 0 20px rgba(168,85,255,0.2);
+    transition: 0.4s;
+}
+
+section:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 0 30px rgba(168,85,255,0.5);
+}
+
+h2 {
+    color: #e9d5ff;
+    text-shadow: 0 0 12px #a855ff;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    background: transparent;
+    color: #e9d5ff;
+    border: 2px solid #a855ff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a855ff;
+    color: #0b0615;
+    box-shadow: 0 0 20px #a855ff;
+    transform: translateY(-2px) scale(1.05);
+}
+.pc-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pc-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.half {
+  width: 50%;
+}
+
+/* PDF кнопка */
+.pdf-btn {
+    display: inline-block;
+    background: #a855ff;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 18px #a855ff;
+    transition: 0.3s;
+}
+
+.pdf-btn:hover {
+    background: #c084fc;
+    box-shadow: 0 0 30px #a855ff;
+    transform: scale(1.08);
+}
+
+/* Таблиці */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #a855ff;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #a855ff;
+    color: #0b0615;
+}
+
+/* Зображення */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 18px rgba(168,85,255,0.5);
+    margin-top: 10px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px #a855ff;
+}
+
+/* Футер */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #150028;
+    color: #e9d5ff;
+    box-shadow: 0 0 20px #a855ff;
+}
+/* =========================
+   НЕОНОВИЙ КУРСОР
+========================= */
+body {
+    cursor: none;
+}
+
+.neon-cursor {
+    position: fixed;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #e9d5ff 0%, #a855ff 60%, transparent 70%);
+    box-shadow: 0 0 15px #a855ff, 0 0 30px #a855ff;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+/* =========================
+   РУХОМЕ СВІТІННЯ H1 H2
+========================= */
+h1, h2 {
+    animation: neonGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes neonGlow {
+    0% {
+        text-shadow: 0 0 5px #7e22ce,
+                     0 0 10px #7e22ce,
+                     0 0 20px #a855ff;
+    }
+    50% {
+        text-shadow: 0 0 15px #a855ff,
+                     0 0 30px #c084fc,
+                     0 0 50px #c084fc;
+    }
+    100% {
+        text-shadow: 0 0 6px #9333ea,
+                     0 0 12px #9333ea,
+                     0 0 25px #a855ff;
+    }
+}
+
+/* =========================
+   НЕОНОВА РАМКА СТОРІНКИ
+========================= */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 8px;
+    border: 1px solid rgba(168,85,255,0.4);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(168,85,255,0.5),
+                inset 0 0 20px rgba(168,85,255,0.3);
+    pointer-events: none;
+}
+
+/* =========================
+   ЕФЕКТ СКАНУВАННЯ
+========================= */
+.scanline {
+    position: fixed;
+    top: -100px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(168,85,255,0.15),
+        transparent
+    );
+    animation: scanMove 6s linear infinite;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes scanMove {
+    from { top: -100px; }
+    to { top: 110%; }
+}
+
+/* =========================
+   ЧАСТИНКИ
+========================= */
+.particle {
+    position: fixed;
+    width: 4px;
+    height: 4px;
+    background: #c084fc;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #a855ff;
+    pointer-events: none;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+.pc-elements {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.pc-text {
+    flex: 1;
+    min-width: 280px;
+}
+.half {
+  width: 50%;
+}
+
+.pc-image {
+    flex: 1;
+    text-align: center;
+}
+
+.pc-image img {
+    max-width: 100%;
+    height: auto;
+}
+p{color: #fdf6f6; /* Темно-серый цвет */
+  font-family: Arial, sans-serif; /* Шрифт */
+  font-size: 30px; /* Размер */
+  line-height: 1.6; /* Межстрочный интервал */
+  text-align: justify; /* Выравнивание по ширине */
+  }
